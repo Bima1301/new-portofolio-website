@@ -1,5 +1,4 @@
 import React from "react";
-import { CgWorkAlt } from "react-icons/cg";
 import firstPorto from "@/public/porto/firstPorto.png";
 import girimulyo from "@/public/porto/girimulyo.png";
 import ciamis from "@/public/porto/ciamis.png";
@@ -22,10 +21,19 @@ import rdhn from "@/public/porto/rdhn.png";
 import OurMoney from "@/public/porto/ourMoney.png";
 import nayanika from "@/public/porto/nayanika.png";
 import paymentProxy from "@/public/porto/paymentProxy.png";
-import { GiVillage } from "react-icons/gi";
-import { MdOutlineInventory2 } from "react-icons/md";
-import { BsCalendarEvent } from "react-icons/bs";
-import { LuWebhook } from "react-icons/lu";
+import {
+  FiBriefcase,
+  FiCalendar,
+  FiCode,
+  FiCreditCard,
+  FiDatabase,
+  FiGlobe,
+  FiHome,
+  FiLayers,
+  FiMonitor,
+  FiPackage,
+} from "react-icons/fi";
+import { title } from "process";
 
 export const links = [
   {
@@ -58,7 +66,7 @@ export const experiencesData = [
   {
     title: "Community Service Program (FS Developer)",
     location: "Malang, Indonesia",
-    icon: React.createElement(GiVillage),
+    icon: React.createElement(FiHome),
     date: "July 2022 - August 2022",
     details: [
       'Collaborated with the village secretary to gather website requirements',
@@ -74,7 +82,7 @@ export const experiencesData = [
   {
     title: "Meta Mata Indonesia Intership (FS Developer)",
     location: "Jakarta, Indonesia",
-    icon: React.createElement(BsCalendarEvent),
+    icon: React.createElement(FiCalendar),
     date: "November 2022 - January 2023",
     details: [
       'Translated website designs into code',
@@ -90,7 +98,7 @@ export const experiencesData = [
   {
     title: "Telkomsel (FS Developer)",
     location: "Malang, Indonesia",
-    icon: React.createElement(MdOutlineInventory2),
+    icon: React.createElement(FiPackage),
     date: "December 2022",
     details: [
       'Developed an intuitive and user-friendly inventory management dashboard',
@@ -104,7 +112,7 @@ export const experiencesData = [
   {
     title: "PT Arkatama Multi Solusindo (FS Developer Intern)",
     location: "Malang, Indonesia",
-    icon: React.createElement(CgWorkAlt),
+    icon: React.createElement(FiCode),
     date: "February 2023 - June 2023",
     details: [
       'Developed and maintained full-stack web applications using the CodeIgniter and Laravel framework',
@@ -120,7 +128,7 @@ export const experiencesData = [
   {
     title: "Meta Mata Indonesia (FS Developer)",
     location: "Jakarta, Indonesia",
-    icon: React.createElement(BsCalendarEvent),
+    icon: React.createElement(FiDatabase),
     date: "January 2023 - October 2023 (Part Time)",
     details: [
       'Specialized in full-stack web application development utilizing Laravel, React, and MySQL',
@@ -137,7 +145,7 @@ export const experiencesData = [
   {
     title: "PT Jogiia Digital Indotech (FE Developer)",
     location: "Yogyakarta, Indonesia",
-    icon: React.createElement(CgWorkAlt),
+    icon: React.createElement(FiLayers),
     date: "October 2024 - February 2025",
     details: [
       'Integrated APIs and third-party libraries, utilizing tRPC for seamless backend communication',
@@ -149,7 +157,7 @@ export const experiencesData = [
   {
     title: "PT Arkatama Multi Solusindo (FS Developer)",
     location: "Malang, Indonesia",
-    icon: React.createElement(CgWorkAlt),
+    icon: React.createElement(FiMonitor),
     date: "February 2025 - February 2026",
     details: [
       "Developed full-stack web applications using Laravel for the backend and ReactJS for the frontend.",
@@ -164,7 +172,7 @@ export const experiencesData = [
   {
     title: "Nodewave (FE Developer)",
     location: "Jakarta, Indonesia",
-    icon: React.createElement(LuWebhook),
+    icon: React.createElement(FiGlobe),
     date: "October 2023 - May 2026 (Full Time)",
     details: [
       'Developed TypeScript-based websites using the Next.js framework.',
@@ -180,16 +188,28 @@ export const experiencesData = [
     ]
   },
   {
-    title: "Akasia (Back End Developer)",
+    title: "Akasia (Full Stack Developer)",
     location: "Jakarta, Indonesia",
-    icon: React.createElement(MdOutlineInventory2),
-    date: "January 2026 - Present (Full Time)",
+    icon: React.createElement(FiCreditCard),
+    date: "January 2026 - Juli 2026 (Full Time)",
     details: [
       "Built and maintained backend services for payment and lending systems using PHP (Laravel), including integrations with multiple banking partners.",
       "Ensured code quality by writing and adjusting automated tests for every feature or system change in a financial-grade environment.",
       "Optimized background jobs by removing redundant tasks and implementing retry mechanisms with configurable attempts and delay intervals to reduce transaction failures.",
       "Managed ticket workflows end-to-end using Jira and Bitbucket, including defining DoD before implementation to ensure alignment with team leads.",
       "Implemented and maintained automated tests for every feature addition or system adjustment, ensuring code quality and system reliability in a financial-grade environment.",
+    ]
+  },
+  {
+    title: "Taiwan Mobile (Software Developer)",
+    location: "Taipei City, Taiwan",
+    icon: React.createElement(FiBriefcase),
+    date: "Agustus 2026 - Present (Full Time)",
+    details: [
+      "Developed backend services with Go, organizing the codebase with hexagonal architecture to separate core business logic from external adapters.",
+      "Built GraphQL schemas and resolvers to expose backend capabilities to client applications.",
+      "Developed user-facing features with React and connected them to GraphQL APIs.",
+      "Worked across the Go backend and React frontend to deliver features through the GraphQL layer.",
     ]
   },
 ] as const;
