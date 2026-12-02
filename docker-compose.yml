@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    container_name: portfolio
+    restart: unless-stopped
+    env_file: [.env]
+    networks: [shared_net]
+networks:
+  shared_net: {external: true, name: shared_net}
